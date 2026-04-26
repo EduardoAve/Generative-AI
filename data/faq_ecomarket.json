@@ -1,0 +1,52 @@
+[
+  {
+    "categoria": "Envíos",
+    "pregunta": "¿Cuánto tarda en llegar mi pedido?",
+    "respuesta": "El tiempo de entrega depende de la ciudad de destino. En ciudades principales de Colombia (Bogotá, Medellín, Cali, Barranquilla) el tiempo es de 2 a 4 días hábiles. En ciudades intermedias y poblaciones, entre 4 y 8 días hábiles. Pedidos a zonas rurales pueden tomar hasta 10 días hábiles."
+  },
+  {
+    "categoria": "Envíos",
+    "pregunta": "¿Hacen envíos a todo Colombia?",
+    "respuesta": "Sí, EcoMarket realiza envíos a todo el territorio nacional. Para algunas zonas remotas (corregimientos, veredas) puede aplicar un costo adicional o un tiempo de entrega mayor. Actualmente no realizamos envíos internacionales."
+  },
+  {
+    "categoria": "Pagos",
+    "pregunta": "¿Qué métodos de pago aceptan?",
+    "respuesta": "Aceptamos tarjetas de crédito y débito (Visa, Mastercard, American Express), PSE, Nequi, Daviplata, y pago contraentrega en ciudades principales para pedidos menores a $300.000 COP."
+  },
+  {
+    "categoria": "Pagos",
+    "pregunta": "¿Es seguro pagar en línea con tarjeta?",
+    "respuesta": "Sí. EcoMarket no almacena los datos de tu tarjeta. Las transacciones se procesan a través de pasarelas de pago certificadas PCI-DSS (Wompi y Mercado Pago) que cumplen los estándares internacionales de seguridad."
+  },
+  {
+    "categoria": "Productos",
+    "pregunta": "¿Sus productos son realmente sostenibles?",
+    "respuesta": "Trabajamos con proveedores que cumplen al menos uno de estos criterios: materiales biodegradables o reutilizables, empaques mínimos o compostables, certificaciones de comercio justo, o procesos artesanales con bajo impacto ambiental. Cada producto incluye una etiqueta de sostenibilidad explicando su origen."
+  },
+  {
+    "categoria": "Productos",
+    "pregunta": "¿Los productos perecederos tienen fecha de vencimiento?",
+    "respuesta": "Sí. Productos como jabones artesanales, champús sólidos y alimentos a granel tienen fecha de vencimiento visible en el empaque. Garantizamos que al momento de la entrega el producto tiene al menos 4 meses antes de vencerse."
+  },
+  {
+    "categoria": "Cuenta",
+    "pregunta": "¿Cómo creo una cuenta en EcoMarket?",
+    "respuesta": "Puedes crear una cuenta en https://ecomarket.co/registro con tu correo electrónico, o registrarte con tu cuenta de Google. Tener cuenta te permite ver tu historial de pedidos, guardar direcciones y acumular puntos del programa Eco-Recompensas."
+  },
+  {
+    "categoria": "Cuenta",
+    "pregunta": "Olvidé mi contraseña, ¿cómo la recupero?",
+    "respuesta": "En la pantalla de inicio de sesión haz clic en 'Olvidé mi contraseña'. Recibirás un enlace en tu correo para restablecerla. El enlace es válido por 30 minutos."
+  },
+  {
+    "categoria": "Devoluciones",
+    "pregunta": "¿Cuánto demora el reembolso después de una devolución?",
+    "respuesta": "Una vez recibido el producto en bodega y validado su estado, el reembolso se procesa en 5 a 7 días hábiles. El tiempo total que tardas en ver el dinero en tu medio de pago depende de tu banco (típicamente 1 a 2 ciclos de facturación adicionales para tarjetas de crédito)."
+  },
+  {
+    "categoria": "Sostenibilidad",
+    "pregunta": "¿Qué hacen con los empaques de envío?",
+    "respuesta": "Usamos cajas de cartón reciclado certificado FSC y rellenos biodegradables (papel kraft, almidón de maíz). Si recibes tu pedido y prefieres devolver el empaque, ofrecemos un cupón del 5% por cada empaque que devuelvas a través de nuestros puntos físicos en Bogotá y Medellín."
+  }
+]

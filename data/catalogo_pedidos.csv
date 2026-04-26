@@ -1,0 +1,11 @@
+pedido_id,producto,categoria,fecha_pedido,fecha_entrega,estado,transportadora,guia,cliente_email
+ECO-10001,Kit Cepillos de Bambú (x3),Higiene personal,2026-03-10,2026-03-15,Entregado,Coordinadora,COO-559871,maria.lopez@example.com
+ECO-10002,Botella Reutilizable 750ml,Accesorios reutilizables,2026-04-02,2026-04-10,En tránsito,Servientrega,SE-882134,carlos.gomez@example.com
+ECO-10003,Set Bolsas de Tela (x5),Accesorios reutilizables,2026-04-08,2026-04-18,En preparación,Coordinadora,PENDIENTE,laura.diaz@example.com
+ECO-10004,Champú Sólido de Romero,Perecedero,2026-04-01,2026-04-12,Retrasado,Servientrega,SE-771203,ana.ramirez@example.com
+ECO-10005,Pajillas de Acero (x8),Accesorios reutilizables,2026-03-25,,Cancelado - Reembolso procesado,N/A,N/A,jorge.martinez@example.com
+ECO-10006,Jabón Artesanal Avena (x2),Perecedero,2026-03-21,2026-03-26,Entregado,Coordinadora,COO-664420,patricia.nunez@example.com
+ECO-10007,Lámpara Solar de Jardín,Hogar sostenible,2026-04-15,,En preparación,Servientrega,PENDIENTE,andres.castro@example.com
+ECO-10008,Copa Menstrual Talla M,Higiene personal,2026-04-12,2026-04-17,Entregado,Coordinadora,COO-771552,daniela.morales@example.com
+ECO-10009,Cubiertos de Bambú (x4),Accesorios reutilizables,2026-04-18,2026-04-23,Entregado,Servientrega,SE-998121,felipe.rojas@example.com
+ECO-10010,Detergente Concentrado a Granel,Perecedero,2026-04-20,,En tránsito,Coordinadora,COO-882345,carolina.silva@example.com
